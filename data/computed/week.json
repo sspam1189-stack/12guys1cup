@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 12,
- "builtAt": "2026-11-24T22:16:15.825Z",
- "marketPlayers": 230,
+ "builtAt": "2026-11-27T02:44:24.796Z",
+ "marketPlayers": 275,
  "games": [
   {
    "matchupId": 3,
@@ -10,7 +10,7 @@
     "rosterId": 1,
     "userId": "469223780661587968",
     "matchupId": 3,
-    "proj": 111.01,
+    "proj": 112.62,
     "lineup": [
      {
       "id": "4984",
@@ -18,9 +18,9 @@
       "pos": "QB",
       "team": "BUF",
       "opp": "KC",
-      "proj": 23.06,
-      "mkt": 0.75,
-      "atd": 0.535
+      "proj": 22.98,
+      "mkt": 0.74,
+      "atd": 0.592
      },
      {
       "id": "8138",
@@ -28,8 +28,8 @@
       "pos": "RB",
       "team": "BUF",
       "opp": "KC",
-      "proj": 14.76,
-      "mkt": 0.65,
+      "proj": 15.11,
+      "mkt": 0.66,
       "atd": 0.524
      },
      {
@@ -38,9 +38,9 @@
       "pos": "RB",
       "team": "NE",
       "opp": "LAC",
-      "proj": 10.33,
+      "proj": 10.97,
       "mkt": 0.7,
-      "atd": 0.385
+      "atd": 0.444
      },
      {
       "id": "12519",
@@ -48,9 +48,9 @@
       "pos": "WR",
       "team": "CHI",
       "opp": "DET",
-      "proj": 11.6,
-      "mkt": 0.75,
-      "atd": 0.426
+      "proj": 11.91,
+      "mkt": 0.76,
+      "atd": 0.417
      },
      {
       "id": "7525",
@@ -58,8 +58,8 @@
       "pos": "WR",
       "team": "PHI",
       "opp": "DAL",
-      "proj": 11.58,
-      "mkt": 0.79,
+      "proj": 12.04,
+      "mkt": 0.8,
       "atd": 0.351
      },
      {
@@ -68,9 +68,9 @@
       "pos": "WR",
       "team": "KC",
       "opp": "BUF",
-      "proj": 6.84,
-      "mkt": 0.85,
-      "atd": 0.294
+      "proj": 6.57,
+      "mkt": 0.84,
+      "atd": 0.222
      },
      {
       "id": "5012",
@@ -78,19 +78,19 @@
       "pos": "TE",
       "team": "BAL",
       "opp": "HOU",
-      "proj": 5.95,
-      "mkt": 0.79,
-      "atd": 0.211
+      "proj": 4.74,
+      "mkt": 0.74,
+      "atd": 0.182
      },
      {
-      "id": "11625",
-      "name": "Adonai Mitchell",
-      "pos": "WR",
-      "team": "NYJ",
-      "opp": "MIA",
-      "proj": 7.28,
-      "mkt": 0.78,
-      "atd": 0.364
+      "id": "10219",
+      "name": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "team": "JAX",
+      "opp": "TEN",
+      "proj": 8.69,
+      "mkt": 0,
+      "atd": null
      },
      {
       "id": "11792",
@@ -118,17 +118,17 @@
     "rosterId": 6,
     "userId": "596094153587216384",
     "matchupId": 3,
-    "proj": 91.86,
+    "proj": 93.2,
     "lineup": [
      {
-      "id": "96",
-      "name": "Aaron Rodgers",
+      "id": "1373",
+      "name": "Geno Smith",
       "pos": "QB",
-      "team": "PIT",
-      "opp": "DEN",
-      "proj": 11.2,
-      "mkt": 0.94,
-      "atd": 0.05
+      "team": "NYJ",
+      "opp": "MIA",
+      "proj": 13.49,
+      "mkt": 0.93,
+      "atd": 0.1
      },
      {
       "id": "9224",
@@ -136,9 +136,9 @@
       "pos": "RB",
       "team": "CIN",
       "opp": "NO",
-      "proj": 11.93,
-      "mkt": 0.73,
-      "atd": 0.583
+      "proj": 11.57,
+      "mkt": 0.76,
+      "atd": 0.535
      },
      {
       "id": "5892",
@@ -146,9 +146,9 @@
       "pos": "RB",
       "team": "HOU",
       "opp": "BAL",
-      "proj": 9.36,
-      "mkt": 0,
-      "atd": null
+      "proj": 9.78,
+      "mkt": 0.6,
+      "atd": 0.5
      },
      {
       "id": "6794",
@@ -156,9 +156,9 @@
       "pos": "WR",
       "team": "MIN",
       "opp": "ATL",
-      "proj": 16.54,
-      "mkt": 0.75,
-      "atd": 0.488
+      "proj": 15.78,
+      "mkt": 0.74,
+      "atd": 0.524
      },
      {
       "id": "8134",
@@ -166,29 +166,29 @@
       "pos": "WR",
       "team": "BUF",
       "opp": "KC",
-      "proj": 6.57,
-      "mkt": 0.86,
-      "atd": 0.267
-     },
-     {
-      "id": "11783",
-      "name": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "opp": "PHI",
-      "proj": 5.89,
-      "mkt": 0.71,
-      "atd": 0.256
-     },
-     {
-      "id": "10236",
-      "name": "Dalton Kincaid",
-      "pos": "TE",
-      "team": "BUF",
-      "opp": "KC",
-      "proj": 6.8,
+      "proj": 6.15,
       "mkt": 0.87,
-      "atd": 0.267
+      "atd": 0.227
+     },
+     {
+      "id": "12718",
+      "name": "Konata Mumpfield",
+      "pos": "WR",
+      "team": "LAR",
+      "opp": "GB",
+      "proj": 6.31,
+      "mkt": 0.72,
+      "atd": 0.2
+     },
+     {
+      "id": "5022",
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "team": "PHI",
+      "opp": "DAL",
+      "proj": 7.17,
+      "mkt": 0.68,
+      "atd": 0.233
      },
      {
       "id": "12514",
@@ -196,27 +196,27 @@
       "pos": "WR",
       "team": "TB",
       "opp": "CAR",
-      "proj": 7.57,
-      "mkt": 0.73,
+      "proj": 7.26,
+      "mkt": 0.72,
       "atd": 0.364
      },
      {
-      "id": "2020",
-      "name": "Cairo Santos",
+      "id": "2747",
+      "name": "Jason Myers",
       "pos": "K",
-      "team": "CHI",
-      "opp": "DET",
-      "proj": 8.41,
+      "team": "SEA",
+      "opp": "SF",
+      "proj": 7.8,
       "mkt": 0,
       "atd": null
      },
      {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
+      "id": "LAR",
+      "name": "Los Angeles Rams",
       "pos": "DEF",
-      "team": "PIT",
-      "opp": "DEN",
-      "proj": 7.59,
+      "team": "LAR",
+      "opp": "GB",
+      "proj": 7.89,
       "mkt": 0,
       "atd": null
      }
@@ -229,7 +229,7 @@
     "rosterId": 2,
     "userId": "595734764493791232",
     "matchupId": 1,
-    "proj": 104.43,
+    "proj": 108.97,
     "lineup": [
      {
       "id": "1166",
@@ -237,9 +237,9 @@
       "pos": "QB",
       "team": "MIN",
       "opp": "ATL",
-      "proj": 15.02,
-      "mkt": 0.9,
-      "atd": 0.077
+      "proj": 16.5,
+      "mkt": 0.91,
+      "atd": 0.063
      },
      {
       "id": "3198",
@@ -247,9 +247,9 @@
       "pos": "RB",
       "team": "BAL",
       "opp": "HOU",
-      "proj": 14.24,
-      "mkt": 0.54,
-      "atd": 0.574
+      "proj": 12.67,
+      "mkt": 0.53,
+      "atd": 0.615
      },
      {
       "id": "8408",
@@ -259,7 +259,7 @@
       "opp": "ATL",
       "proj": 8.84,
       "mkt": 0.68,
-      "atd": 0.488
+      "atd": 0.323
      },
      {
       "id": "10229",
@@ -267,9 +267,9 @@
       "pos": "WR",
       "team": "KC",
       "opp": "BUF",
-      "proj": 9.1,
-      "mkt": 0.76,
-      "atd": 0.328
+      "proj": 9.11,
+      "mkt": 0.73,
+      "atd": 0.27
      },
      {
       "id": "13279",
@@ -277,9 +277,9 @@
       "pos": "WR",
       "team": "TEN",
       "opp": "JAX",
-      "proj": 7.72,
+      "proj": 8.49,
       "mkt": 0.87,
-      "atd": 0.303
+      "atd": 0.286
      },
      {
       "id": "9487",
@@ -287,9 +287,9 @@
       "pos": "WR",
       "team": "JAX",
       "opp": "TEN",
-      "proj": 15.05,
-      "mkt": 0.71,
-      "atd": 0.524
+      "proj": 14.1,
+      "mkt": 0.68,
+      "atd": 0.535
      },
      {
       "id": "8130",
@@ -297,9 +297,9 @@
       "pos": "TE",
       "team": "ARI",
       "opp": "WAS",
-      "proj": 11.63,
-      "mkt": 0.46,
-      "atd": 0.426
+      "proj": 11.79,
+      "mkt": 0.75,
+      "atd": 0.323
      },
      {
       "id": "2449",
@@ -307,9 +307,9 @@
       "pos": "WR",
       "team": "WAS",
       "opp": "ARI",
-      "proj": 10.41,
-      "mkt": 0.44,
-      "atd": 0.426
+      "proj": 10.35,
+      "mkt": 0.65,
+      "atd": 0.385
      },
      {
       "id": "7042",
@@ -317,17 +317,17 @@
       "pos": "K",
       "team": "BUF",
       "opp": "KC",
-      "proj": 7.72,
+      "proj": 7.64,
       "mkt": 0,
       "atd": null
      },
      {
-      "id": "KC",
-      "name": "Kansas City Chiefs",
+      "id": "WAS",
+      "name": "Washington Commanders",
       "pos": "DEF",
-      "team": "KC",
-      "opp": "BUF",
-      "proj": 4.7,
+      "team": "WAS",
+      "opp": "ARI",
+      "proj": 9.48,
       "mkt": 0,
       "atd": null
      }
@@ -337,7 +337,7 @@
     "rosterId": 8,
     "userId": "471865126467661824",
     "matchupId": 1,
-    "proj": 101.22,
+    "proj": 115.99,
     "lineup": [
      {
       "id": "11560",
@@ -345,9 +345,9 @@
       "pos": "QB",
       "team": "CHI",
       "opp": "DET",
-      "proj": 20.77,
+      "proj": 20.42,
       "mkt": 0.91,
-      "atd": 0.222
+      "atd": 0.233
      },
      {
       "id": "12490",
@@ -355,19 +355,19 @@
       "pos": "RB",
       "team": "JAX",
       "opp": "TEN",
-      "proj": 15.31,
+      "proj": 14.06,
       "mkt": 0,
       "atd": null
      },
      {
-      "id": "4035",
-      "name": "Alvin Kamara",
+      "id": "9509",
+      "name": "Bijan Robinson",
       "pos": "RB",
-      "team": "NO",
-      "opp": "CIN",
-      "proj": 4.6,
-      "mkt": 0,
-      "atd": null
+      "team": "ATL",
+      "opp": "MIN",
+      "proj": 14.44,
+      "mkt": 0.71,
+      "atd": 0.556
      },
      {
       "id": "8144",
@@ -375,9 +375,9 @@
       "pos": "WR",
       "team": "NO",
       "opp": "CIN",
-      "proj": 12.14,
+      "proj": 11.39,
       "mkt": 0.83,
-      "atd": 0.351
+      "atd": 0.328
      },
      {
       "id": "9997",
@@ -385,9 +385,9 @@
       "pos": "WR",
       "team": "BAL",
       "opp": "HOU",
-      "proj": 11.93,
-      "mkt": 0.82,
-      "atd": 0.351
+      "proj": 12.91,
+      "mkt": 0.83,
+      "atd": 0.328
      },
      {
       "id": "13296",
@@ -395,19 +395,19 @@
       "pos": "WR",
       "team": "MIA",
       "opp": "NYJ",
-      "proj": 9.23,
-      "mkt": 0.8,
-      "atd": 0.299
+      "proj": 7.92,
+      "mkt": 0.78,
+      "atd": 0.267
      },
      {
-      "id": "9482",
-      "name": "Michael Mayer",
+      "id": "11604",
+      "name": "Brock Bowers",
       "pos": "TE",
       "team": "LV",
       "opp": "CLE",
-      "proj": 5.49,
-      "mkt": 0,
-      "atd": null
+      "proj": 12.94,
+      "mkt": 0.74,
+      "atd": 0.286
      },
      {
       "id": "13281",
@@ -415,9 +415,9 @@
       "pos": "WR",
       "team": "NO",
       "opp": "CIN",
-      "proj": 8.86,
+      "proj": 8.36,
       "mkt": 0.78,
-      "atd": 0.256
+      "atd": 0.267
      },
      {
       "id": "1945",
@@ -425,7 +425,7 @@
       "pos": "K",
       "team": "PIT",
       "opp": "DEN",
-      "proj": 7.26,
+      "proj": 7.05,
       "mkt": 0,
       "atd": null
      },
@@ -435,7 +435,7 @@
       "pos": "DEF",
       "team": "BUF",
       "opp": "KC",
-      "proj": 5.63,
+      "proj": 6.5,
       "mkt": 0,
       "atd": null
      }
@@ -448,7 +448,7 @@
     "rosterId": 3,
     "userId": "467208097522249728",
     "matchupId": 6,
-    "proj": 99.11,
+    "proj": 102.17,
     "lineup": [
      {
       "id": "4046",
@@ -456,9 +456,9 @@
       "pos": "QB",
       "team": "KC",
       "opp": "BUF",
-      "proj": 16.38,
-      "mkt": 0.91,
-      "atd": 0.125
+      "proj": 16.06,
+      "mkt": 0.9,
+      "atd": 0.167
      },
      {
       "id": "11584",
@@ -466,19 +466,19 @@
       "pos": "RB",
       "team": "TB",
       "opp": "CAR",
-      "proj": 17.42,
-      "mkt": 0.62,
-      "atd": 0.545
+      "proj": 17.41,
+      "mkt": 0.61,
+      "atd": 0.556
      },
      {
-      "id": "6806",
-      "name": "J.K. Dobbins",
+      "id": "4147",
+      "name": "Samaje Perine",
       "pos": "RB",
-      "team": "DEN",
-      "opp": null,
-      "proj": 0.61,
-      "mkt": 1,
-      "atd": 0.125
+      "team": "CIN",
+      "opp": "NO",
+      "proj": 7.63,
+      "mkt": 0.58,
+      "atd": 0.392
      },
      {
       "id": "7547",
@@ -486,19 +486,19 @@
       "pos": "WR",
       "team": "DET",
       "opp": "CHI",
-      "proj": 16.78,
-      "mkt": 0.75,
+      "proj": 16.52,
+      "mkt": 0.73,
       "atd": 0.583
      },
      {
-      "id": "5872",
-      "name": "Deebo Samuel Sr.",
+      "id": "11624",
+      "name": "Xavier Worthy",
       "pos": "WR",
-      "team": "SF",
-      "opp": "SEA",
-      "proj": 5.77,
-      "mkt": 0.74,
-      "atd": 0.2
+      "team": "KC",
+      "opp": "BUF",
+      "proj": 4.28,
+      "mkt": 0.76,
+      "atd": 0.154
      },
      {
       "id": "11620",
@@ -506,9 +506,9 @@
       "pos": "WR",
       "team": "CHI",
       "opp": "DET",
-      "proj": 8.41,
+      "proj": 8.54,
       "mkt": 0.78,
-      "atd": 0.385
+      "atd": 0.357
      },
      {
       "id": "1466",
@@ -516,9 +516,9 @@
       "pos": "TE",
       "team": "KC",
       "opp": "BUF",
-      "proj": 8.4,
+      "proj": 8.45,
       "mkt": 0.8,
-      "atd": 0.339
+      "atd": 0.286
      },
      {
       "id": "11635",
@@ -526,9 +526,9 @@
       "pos": "WR",
       "team": "LAC",
       "opp": "NE",
-      "proj": 9.27,
-      "mkt": 0,
-      "atd": null
+      "proj": 6.94,
+      "mkt": 0.77,
+      "atd": 0.2
      },
      {
       "id": "5189",
@@ -536,17 +536,17 @@
       "pos": "K",
       "team": "SF",
       "opp": "SEA",
-      "proj": 7.82,
+      "proj": 7.7,
       "mkt": 0,
       "atd": null
      },
      {
-      "id": "LAC",
-      "name": "Los Angeles Chargers",
+      "id": "NYG",
+      "name": "New York Giants",
       "pos": "DEF",
-      "team": "LAC",
-      "opp": "NE",
-      "proj": 8.25,
+      "team": "NYG",
+      "opp": "IND",
+      "proj": 8.64,
       "mkt": 0,
       "atd": null
      }
@@ -556,7 +556,7 @@
     "rosterId": 4,
     "userId": "471856560138612736",
     "matchupId": 6,
-    "proj": 102.98,
+    "proj": 102.93,
     "lineup": [
      {
       "id": "9758",
@@ -564,9 +564,9 @@
       "pos": "QB",
       "team": "HOU",
       "opp": "BAL",
-      "proj": 18.87,
-      "mkt": 0.9,
-      "atd": 0.174
+      "proj": 19.15,
+      "mkt": 0.93,
+      "atd": 0.154
      },
      {
       "id": "6813",
@@ -574,9 +574,9 @@
       "pos": "RB",
       "team": "IND",
       "opp": "NYG",
-      "proj": 13.85,
-      "mkt": 0.69,
-      "atd": 0.592
+      "proj": 13.4,
+      "mkt": 0.7,
+      "atd": 0.512
      },
      {
       "id": "8155",
@@ -584,9 +584,9 @@
       "pos": "RB",
       "team": "NYJ",
       "opp": "MIA",
-      "proj": 10.56,
-      "mkt": 0.78,
-      "atd": 0.465
+      "proj": 11.39,
+      "mkt": 0.79,
+      "atd": 0.455
      },
      {
       "id": "8167",
@@ -594,19 +594,19 @@
       "pos": "WR",
       "team": "GB",
       "opp": "LAR",
-      "proj": 13.36,
+      "proj": 13.32,
       "mkt": 0.7,
-      "atd": 0.37
+      "atd": 0.377
      },
      {
-      "id": "5045",
-      "name": "Courtland Sutton",
+      "id": "12499",
+      "name": "Elic Ayomanor",
       "pos": "WR",
-      "team": "DEN",
-      "opp": "PIT",
-      "proj": 4.93,
+      "team": "TEN",
+      "opp": "JAX",
+      "proj": 4.99,
       "mkt": 0.76,
-      "atd": 0.208
+      "atd": 0.167
      },
      {
       "id": "5846",
@@ -614,9 +614,9 @@
       "pos": "WR",
       "team": "PIT",
       "opp": "DEN",
-      "proj": 5.77,
-      "mkt": 0.75,
-      "atd": 0.238
+      "proj": 5.37,
+      "mkt": 0.73,
+      "atd": 0.2
      },
      {
       "id": "12518",
@@ -624,9 +624,9 @@
       "pos": "TE",
       "team": "IND",
       "opp": "NYG",
-      "proj": 7.89,
-      "mkt": 0.74,
-      "atd": 0.278
+      "proj": 6.53,
+      "mkt": 0.7,
+      "atd": 0.227
      },
      {
       "id": "12512",
@@ -634,9 +634,9 @@
       "pos": "RB",
       "team": "CLE",
       "opp": "LV",
-      "proj": 10.97,
+      "proj": 10.89,
       "mkt": 0.64,
-      "atd": 0.488
+      "atd": 0.444
      },
      {
       "id": "12185",
@@ -644,17 +644,17 @@
       "pos": "K",
       "team": "IND",
       "opp": "NYG",
-      "proj": 7.51,
+      "proj": 7.55,
       "mkt": 0,
       "atd": null
      },
      {
-      "id": "DEN",
-      "name": "Denver Broncos",
+      "id": "NE",
+      "name": "New England Patriots",
       "pos": "DEF",
-      "team": "DEN",
-      "opp": "PIT",
-      "proj": 9.27,
+      "team": "NE",
+      "opp": "LAC",
+      "proj": 10.34,
       "mkt": 0,
       "atd": null
      }
@@ -667,17 +667,17 @@
     "rosterId": 5,
     "userId": "470142073480146944",
     "matchupId": 2,
-    "proj": 108.54,
+    "proj": 121.73,
     "lineup": [
      {
-      "id": "9228",
-      "name": "Bryce Young",
+      "id": "11565",
+      "name": "J.J. McCarthy",
       "pos": "QB",
-      "team": "CAR",
-      "opp": "TB",
-      "proj": 15.46,
-      "mkt": 0.92,
-      "atd": 0.143
+      "team": "NYG",
+      "opp": "IND",
+      "proj": 16.12,
+      "mkt": 0.9,
+      "atd": 0.174
      },
      {
       "id": "8150",
@@ -685,19 +685,19 @@
       "pos": "RB",
       "team": "LAR",
       "opp": "GB",
-      "proj": 14,
-      "mkt": 0.65,
+      "proj": 13.29,
+      "mkt": 0.67,
       "atd": 0.476
      },
      {
-      "id": "12507",
-      "name": "Omarion Hampton",
+      "id": "13337",
+      "name": "Emmett Johnson",
       "pos": "RB",
-      "team": "LAC",
-      "opp": "NE",
-      "proj": 10.79,
-      "mkt": 0.55,
-      "atd": 0.417
+      "team": "KC",
+      "opp": "BUF",
+      "proj": 17.26,
+      "mkt": 0.72,
+      "atd": 0.649
      },
      {
       "id": "9488",
@@ -705,8 +705,8 @@
       "pos": "WR",
       "team": "SEA",
       "opp": "SF",
-      "proj": 19.73,
-      "mkt": 0.68,
+      "proj": 19.66,
+      "mkt": 0.69,
       "atd": 0.455
      },
      {
@@ -715,9 +715,9 @@
       "pos": "WR",
       "team": "DEN",
       "opp": "PIT",
-      "proj": 7.57,
-      "mkt": 0.8,
-      "atd": 0.25
+      "proj": 7.44,
+      "mkt": 0.81,
+      "atd": 0.263
      },
      {
       "id": "13301",
@@ -725,9 +725,9 @@
       "pos": "WR",
       "team": "WAS",
       "opp": "ARI",
-      "proj": 6.72,
-      "mkt": 0,
-      "atd": null
+      "proj": 8.38,
+      "mkt": 0.78,
+      "atd": 0.294
      },
      {
       "id": "10859",
@@ -735,19 +735,19 @@
       "pos": "TE",
       "team": "DET",
       "opp": "CHI",
-      "proj": 8.99,
+      "proj": 9.41,
       "mkt": 0.75,
-      "atd": 0.345
+      "atd": 0.364
      },
      {
-      "id": "13337",
-      "name": "Emmett Johnson",
+      "id": "12507",
+      "name": "Omarion Hampton",
       "pos": "RB",
-      "team": "KC",
-      "opp": "BUF",
-      "proj": 5.62,
-      "mkt": 0,
-      "atd": null
+      "team": "LAC",
+      "opp": "NE",
+      "proj": 10.52,
+      "mkt": 0.73,
+      "atd": 0.426
      },
      {
       "id": "11533",
@@ -755,7 +755,7 @@
       "pos": "K",
       "team": "DAL",
       "opp": "PHI",
-      "proj": 9.05,
+      "proj": 9.15,
       "mkt": 0,
       "atd": null
      },
@@ -765,7 +765,7 @@
       "pos": "DEF",
       "team": "JAX",
       "opp": "TEN",
-      "proj": 10.61,
+      "proj": 10.5,
       "mkt": 0,
       "atd": null
      }
@@ -775,7 +775,7 @@
     "rosterId": 7,
     "userId": "471861310779289600",
     "matchupId": 2,
-    "proj": 113.42,
+    "proj": 115.17,
     "lineup": [
      {
       "id": "12545",
@@ -783,9 +783,9 @@
       "pos": "QB",
       "team": "NO",
       "opp": "CIN",
-      "proj": 16.03,
-      "mkt": 0.86,
-      "atd": 0.256
+      "proj": 15.67,
+      "mkt": 0.93,
+      "atd": 0.19
      },
      {
       "id": "7594",
@@ -793,9 +793,9 @@
       "pos": "RB",
       "team": "CAR",
       "opp": "TB",
-      "proj": 13.03,
-      "mkt": 0.7,
-      "atd": 0.535
+      "proj": 13.24,
+      "mkt": 0.68,
+      "atd": 0.5
      },
      {
       "id": "9221",
@@ -803,9 +803,9 @@
       "pos": "RB",
       "team": "DET",
       "opp": "CHI",
-      "proj": 21.84,
+      "proj": 22.74,
       "mkt": 0.67,
-      "atd": 0.722
+      "atd": 0.733
      },
      {
       "id": "2216",
@@ -813,9 +813,9 @@
       "pos": "WR",
       "team": "SF",
       "opp": "SEA",
-      "proj": 11.06,
-      "mkt": 0.77,
-      "atd": 0.351
+      "proj": 10.44,
+      "mkt": 0.76,
+      "atd": 0.328
      },
      {
       "id": "8112",
@@ -823,9 +823,9 @@
       "pos": "WR",
       "team": "ATL",
       "opp": "MIN",
-      "proj": 9.18,
-      "mkt": 0.91,
-      "atd": 0.345
+      "proj": 10.36,
+      "mkt": 0.92,
+      "atd": 0.282
      },
      {
       "id": "13285",
@@ -833,9 +833,9 @@
       "pos": "WR",
       "team": "NYG",
       "opp": "IND",
-      "proj": 5.01,
-      "mkt": 0.81,
-      "atd": 0.211
+      "proj": 5.22,
+      "mkt": 0.82,
+      "atd": 0.208
      },
      {
       "id": "8131",
@@ -843,9 +843,9 @@
       "pos": "TE",
       "team": "NYG",
       "opp": "IND",
-      "proj": 10.51,
+      "proj": 10.78,
       "mkt": 0.67,
-      "atd": 0.4
+      "atd": 0.333
      },
      {
       "id": "12517",
@@ -853,9 +853,9 @@
       "pos": "TE",
       "team": "CHI",
       "opp": "DET",
-      "proj": 10.67,
+      "proj": 10.65,
       "mkt": 0.77,
-      "atd": 0.444
+      "atd": 0.426
      },
      {
       "id": "7839",
@@ -863,7 +863,7 @@
       "pos": "K",
       "team": "CIN",
       "opp": "NO",
-      "proj": 8.36,
+      "proj": 8.28,
       "mkt": 0,
       "atd": null
      },
@@ -873,7 +873,7 @@
       "pos": "DEF",
       "team": "SF",
       "opp": "SEA",
-      "proj": 7.73,
+      "proj": 7.79,
       "mkt": 0,
       "atd": null
      }
@@ -886,7 +886,7 @@
     "rosterId": 9,
     "userId": "472225780726755328",
     "matchupId": 5,
-    "proj": 99.72,
+    "proj": 104.35,
     "lineup": [
      {
       "id": "11563",
@@ -894,7 +894,7 @@
       "pos": "QB",
       "team": "DEN",
       "opp": "PIT",
-      "proj": 13.91,
+      "proj": 13.89,
       "mkt": 0.91,
       "atd": 0.154
      },
@@ -904,9 +904,9 @@
       "pos": "RB",
       "team": "CHI",
       "opp": "DET",
-      "proj": 13.58,
-      "mkt": 0.54,
-      "atd": 0.556
+      "proj": 12.81,
+      "mkt": 0.56,
+      "atd": 0.583
      },
      {
       "id": "4034",
@@ -914,9 +914,9 @@
       "pos": "RB",
       "team": "SF",
       "opp": "SEA",
-      "proj": 16.05,
-      "mkt": 0.6,
-      "atd": 0.63
+      "proj": 15.87,
+      "mkt": 0.61,
+      "atd": 0.6
      },
      {
       "id": "11632",
@@ -924,9 +924,9 @@
       "pos": "WR",
       "team": "NYG",
       "opp": "IND",
-      "proj": 11.46,
+      "proj": 11.33,
       "mkt": 0.79,
-      "atd": 0.465
+      "atd": 0.4
      },
      {
       "id": "7569",
@@ -934,9 +934,9 @@
       "pos": "WR",
       "team": "HOU",
       "opp": "BAL",
-      "proj": 13.16,
-      "mkt": 0.65,
-      "atd": 0.488
+      "proj": 12.68,
+      "mkt": 0.62,
+      "atd": 0.444
      },
      {
       "id": "12492",
@@ -944,29 +944,29 @@
       "pos": "WR",
       "team": "DEN",
       "opp": "PIT",
-      "proj": 5.36,
-      "mkt": 0.73,
-      "atd": 0.182
-     },
-     {
-      "id": "7002",
-      "name": "Juwan Johnson",
-      "pos": "TE",
-      "team": "NO",
-      "opp": "CIN",
-      "proj": 5.19,
-      "mkt": 0,
-      "atd": null
-     },
-     {
-      "id": "7021",
-      "name": "Rico Dowdle",
-      "pos": "RB",
-      "team": "PIT",
-      "opp": "DEN",
-      "proj": 5.56,
+      "proj": 5.34,
       "mkt": 0.75,
-      "atd": 0.227
+      "atd": 0.174
+     },
+     {
+      "id": "7553",
+      "name": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "team": "ATL",
+      "opp": "MIN",
+      "proj": 6.19,
+      "mkt": 0.69,
+      "atd": 0.213
+     },
+     {
+      "id": "12506",
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "team": "CLE",
+      "opp": "LV",
+      "proj": 8.29,
+      "mkt": 0.68,
+      "atd": 0.345
      },
      {
       "id": "6650",
@@ -979,12 +979,12 @@
       "atd": null
      },
      {
-      "id": "CAR",
-      "name": "Carolina Panthers",
+      "id": "NYJ",
+      "name": "New York Jets",
       "pos": "DEF",
-      "team": "CAR",
-      "opp": "TB",
-      "proj": 6.66,
+      "team": "NYJ",
+      "opp": "MIA",
+      "proj": 9.16,
       "mkt": 0,
       "atd": null
      }
@@ -994,7 +994,7 @@
     "rosterId": 12,
     "userId": "869377838724317184",
     "matchupId": 5,
-    "proj": 105.62,
+    "proj": 108.99,
     "lineup": [
      {
       "id": "11566",
@@ -1002,9 +1002,9 @@
       "pos": "QB",
       "team": "WAS",
       "opp": "ARI",
-      "proj": 21,
-      "mkt": 0.38,
-      "atd": 0.392
+      "proj": 19.4,
+      "mkt": 0.9,
+      "atd": 0.256
      },
      {
       "id": "12481",
@@ -1012,9 +1012,9 @@
       "pos": "RB",
       "team": "NYG",
       "opp": "IND",
-      "proj": 15.03,
-      "mkt": 0.61,
-      "atd": 0.574
+      "proj": 16.02,
+      "mkt": 0.63,
+      "atd": 0.608
      },
      {
       "id": "11586",
@@ -1022,8 +1022,8 @@
       "pos": "RB",
       "team": "LAR",
       "opp": "GB",
-      "proj": 10.67,
-      "mkt": 0.67,
+      "proj": 11.92,
+      "mkt": 0.7,
       "atd": 0.426
      },
      {
@@ -1032,9 +1032,9 @@
       "pos": "WR",
       "team": "NYJ",
       "opp": "MIA",
-      "proj": 11.93,
-      "mkt": 0.73,
-      "atd": 0.435
+      "proj": 11.46,
+      "mkt": 0.71,
+      "atd": 0.385
      },
      {
       "id": "8148",
@@ -1042,9 +1042,9 @@
       "pos": "WR",
       "team": "DET",
       "opp": "CHI",
-      "proj": 10.17,
-      "mkt": 0.71,
-      "atd": 0.323
+      "proj": 10.43,
+      "mkt": 0.7,
+      "atd": 0.333
      },
      {
       "id": "10218",
@@ -1052,9 +1052,9 @@
       "pos": "WR",
       "team": "HOU",
       "opp": "BAL",
-      "proj": 5.69,
-      "mkt": 0.74,
-      "atd": 0.282
+      "proj": 5.61,
+      "mkt": 0.73,
+      "atd": 0.299
      },
      {
       "id": "4993",
@@ -1062,9 +1062,9 @@
       "pos": "TE",
       "team": "CIN",
       "opp": "NO",
-      "proj": 6.56,
-      "mkt": 0.62,
-      "atd": 0.357
+      "proj": 5.99,
+      "mkt": 0.61,
+      "atd": 0.377
      },
      {
       "id": "12527",
@@ -1072,9 +1072,9 @@
       "pos": "RB",
       "team": "LV",
       "opp": "CLE",
-      "proj": 11.61,
-      "mkt": 0.62,
-      "atd": 0.408
+      "proj": 11.18,
+      "mkt": 0.77,
+      "atd": 0.345
      },
      {
       "id": "3451",
@@ -1082,17 +1082,17 @@
       "pos": "K",
       "team": "HOU",
       "opp": "BAL",
-      "proj": 9.17,
+      "proj": 9.21,
       "mkt": 0,
       "atd": null
      },
      {
-      "id": "DET",
-      "name": "Detroit Lions",
+      "id": "TB",
+      "name": "Tampa Bay Buccaneers",
       "pos": "DEF",
-      "team": "DET",
-      "opp": "CHI",
-      "proj": 3.79,
+      "team": "TB",
+      "opp": "CAR",
+      "proj": 7.77,
       "mkt": 0,
       "atd": null
      }
@@ -1105,7 +1105,7 @@
     "rosterId": 10,
     "userId": "869712074853523456",
     "matchupId": 4,
-    "proj": 121.06,
+    "proj": 126.64,
     "lineup": [
      {
       "id": "3294",
@@ -1113,9 +1113,9 @@
       "pos": "QB",
       "team": "DAL",
       "opp": "PHI",
-      "proj": 19.32,
+      "proj": 19.84,
       "mkt": 0.93,
-      "atd": 0.133
+      "atd": 0.143
      },
      {
       "id": "7588",
@@ -1123,9 +1123,9 @@
       "pos": "RB",
       "team": "DAL",
       "opp": "PHI",
-      "proj": 16.08,
+      "proj": 16.46,
       "mkt": 0.53,
-      "atd": 0.643
+      "atd": 0.649
      },
      {
       "id": "13345",
@@ -1133,9 +1133,9 @@
       "pos": "RB",
       "team": "DEN",
       "opp": "PIT",
-      "proj": 17.26,
-      "mkt": 0.67,
-      "atd": 0.574
+      "proj": 17.44,
+      "mkt": 0.65,
+      "atd": 0.583
      },
      {
       "id": "7564",
@@ -1143,8 +1143,8 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "NO",
-      "proj": 17.15,
-      "mkt": 0.72,
+      "proj": 17.07,
+      "mkt": 0.73,
       "atd": 0.565
      },
      {
@@ -1153,9 +1153,9 @@
       "pos": "WR",
       "team": "BUF",
       "opp": "KC",
-      "proj": 8.48,
-      "mkt": 0.77,
-      "atd": 0.308
+      "proj": 8.32,
+      "mkt": 0.79,
+      "atd": 0.278
      },
      {
       "id": "8137",
@@ -1163,19 +1163,19 @@
       "pos": "WR",
       "team": "DAL",
       "opp": "PHI",
-      "proj": 12.4,
-      "mkt": 0.82,
+      "proj": 12.08,
+      "mkt": 0.8,
       "atd": 0.535
      },
      {
-      "id": "2505",
-      "name": "Darren Waller",
+      "id": "9480",
+      "name": "Brenton Strange",
       "pos": "TE",
-      "team": "CAR",
-      "opp": "TB",
-      "proj": 5.86,
-      "mkt": 0.67,
-      "atd": 0.217
+      "team": "JAX",
+      "opp": "TEN",
+      "proj": 5.5,
+      "mkt": 0.7,
+      "atd": 0.313
      },
      {
       "id": "12495",
@@ -1183,9 +1183,9 @@
       "pos": "RB",
       "team": "MIA",
       "opp": "NYJ",
-      "proj": 12.98,
+      "proj": 12.2,
       "mkt": 0.72,
-      "atd": 0.545
+      "atd": 0.465
      },
      {
       "id": "11539",
@@ -1198,12 +1198,12 @@
       "atd": null
      },
      {
-      "id": "CHI",
-      "name": "Chicago Bears",
+      "id": "CLE",
+      "name": "Cleveland Browns",
       "pos": "DEF",
-      "team": "CHI",
-      "opp": "DET",
-      "proj": 3.23,
+      "team": "CLE",
+      "opp": "LV",
+      "proj": 9.43,
       "mkt": 0,
       "atd": null
      }
@@ -1213,7 +1213,7 @@
     "rosterId": 11,
     "userId": "596864194553368576",
     "matchupId": 4,
-    "proj": 118.24,
+    "proj": 119.52,
     "lineup": [
      {
       "id": "6770",
@@ -1221,9 +1221,9 @@
       "pos": "QB",
       "team": "CIN",
       "opp": "NO",
-      "proj": 22.52,
+      "proj": 22.43,
       "mkt": 0.91,
-      "atd": 0.278
+      "atd": 0.2
      },
      {
       "id": "8228",
@@ -1231,9 +1231,9 @@
       "pos": "RB",
       "team": "PIT",
       "opp": "DEN",
-      "proj": 9.72,
-      "mkt": 0.85,
-      "atd": 0.333
+      "proj": 10.64,
+      "mkt": 0.87,
+      "atd": 0.345
      },
      {
       "id": "4866",
@@ -1241,9 +1241,9 @@
       "pos": "RB",
       "team": "PHI",
       "opp": "DAL",
-      "proj": 11.77,
-      "mkt": 0.66,
-      "atd": 0.5
+      "proj": 12.38,
+      "mkt": 0.62,
+      "atd": 0.488
      },
      {
       "id": "6786",
@@ -1251,9 +1251,9 @@
       "pos": "WR",
       "team": "DAL",
       "opp": "PHI",
-      "proj": 16.73,
+      "proj": 17.07,
       "mkt": 0.76,
-      "atd": 0.615
+      "atd": 0.608
      },
      {
       "id": "12526",
@@ -1261,7 +1261,7 @@
       "pos": "WR",
       "team": "CAR",
       "opp": "TB",
-      "proj": 9.36,
+      "proj": 9.51,
       "mkt": 0.79,
       "atd": 0.364
      },
@@ -1271,8 +1271,8 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "NO",
-      "proj": 13.12,
-      "mkt": 0.75,
+      "proj": 12.96,
+      "mkt": 0.76,
       "atd": 0.488
      },
      {
@@ -1281,9 +1281,9 @@
       "pos": "TE",
       "team": "WAS",
       "opp": "ARI",
-      "proj": 8.33,
-      "mkt": 0,
-      "atd": null
+      "proj": 7.52,
+      "mkt": 0.71,
+      "atd": 0.303
      },
      {
       "id": "11646",
@@ -1291,9 +1291,9 @@
       "pos": "WR",
       "team": "CAR",
       "opp": "TB",
-      "proj": 8.22,
-      "mkt": 0.7,
-      "atd": 0.263
+      "proj": 8.46,
+      "mkt": 0.73,
+      "atd": 0.27
      },
      {
       "id": "11786",
@@ -1301,7 +1301,7 @@
       "pos": "K",
       "team": "JAX",
       "opp": "TEN",
-      "proj": 9.05,
+      "proj": 9.18,
       "mkt": 0,
       "atd": null
      },
@@ -1311,7 +1311,7 @@
       "pos": "DEF",
       "team": "HOU",
       "opp": "BAL",
-      "proj": 9.42,
+      "proj": 9.37,
       "mkt": 0,
       "atd": null
      }
