@@ -60,6 +60,7 @@
   "daily_waivers_last_ran": 27
  },
  "avatar": "85191aaca12ef4baf9310df437b6ec34",
+ "company_id": null,
  "league_id": "916398981893251072",
  "shard": 102,
  "season": "2023",
@@ -131,7 +132,6 @@
   "pts_allow_7_13": 13,
   "st_ff": 1
  },
- "company_id": null,
  "last_message_id": "1048173224816336896",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
@@ -141,14 +141,9 @@
  "last_message_text_map": null,
  "last_message_time": 1704266480215,
  "last_pinned_message_id": "1005554272429342720",
- "draft_id": "916398981893251073",
  "last_read_id": null,
+ "draft_id": "916398981893251073",
  "previous_league_id": "784476050058035200",
- "bracket_id": 1045827335796117500,
- "bracket_overrides_id": null,
- "group_id": null,
- "loser_bracket_id": 1045827335800311800,
- "loser_bracket_overrides_id": null,
  "roster_positions": [
   "QB",
   "RB",
@@ -166,5 +161,10 @@
   "BN",
   "BN"
  ],
+ "bracket_id": 1045827335796117500,
+ "bracket_overrides_id": null,
+ "group_id": null,
+ "loser_bracket_id": 1045827335800311800,
+ "loser_bracket_overrides_id": null,
  "total_rosters": 12
 }
